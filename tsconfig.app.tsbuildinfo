@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/charactertypedialog.tsx","./src/components/confirmdialog.tsx","./src/components/toast.tsx","./src/lib/passwordgenerator.ts","./src/lib/storage.ts"],"version":"5.9.3"}
